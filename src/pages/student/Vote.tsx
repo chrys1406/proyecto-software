@@ -21,7 +21,8 @@ import {
   PlayCircle,
   Check,
   UserCheck,
-  Info
+  Info,
+  UserX
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
